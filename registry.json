@@ -1360,4 +1360,17 @@
     ],
     "category": "Infra"
   }
+,
+  {
+    "repo_url": "https://github.com/sands786/veyra",
+    "telegram": [
+      "Forgeclaw"
+    ],
+    "name": "Veyra",
+    "one_liner": "Privacy-first financial coordination on Starknet with wallet-owned payroll, Launchpad, Private Markets, and commit–reveal Agent workflows.",
+    "category": "Payments",
+    "team": [
+      "sands786"
+    ]
+  }
 ]
